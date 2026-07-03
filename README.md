@@ -245,6 +245,8 @@ This project was inspired by the educational work of Albert Malvino and Ben Eate
 
 We would also like to acknowledge the [Centre for SoC & FPGA Design Laboratory](https://www.linkedin.com/in/bit-centre-for-soc-and-fpga-design-52a50b3a3) at [Bannari Amman Institute of Technology](https://www.bitsathy.ac.in/), Erode, Tamil Nadu, India, for providing a supportive environment for learning and experimentation in digital design and VLSI development. Special thanks to [Dr. Elango S](https://www.linkedin.com/in/elango-sekar-8973b958), Associate Professor, ECE, Bannari Amman Institute of Technology for his guidance, encouragement, and support throughout the development of this project.
 
+---
+
 ## What is Tiny Tapeout?
 
 Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
